@@ -1,5 +1,37 @@
 # InkMark 更新日志 / Release Notes
 
+## 1.2.0 — 2026-12-04 (Windows / Android)
+
+### 中文
+
+#### 功能更新
+
+- **界面与主题**：Android 更新界面并新增主题预览页，调整 InkMark 浅色和深色主题。
+- **Android 编辑**：新增保存按钮和未保存提示。
+- **Windows 继续阅读**：重新打开文档时，可回到上次阅读的位置。
+- **Windows 表格编辑**：支持批量复制、插入和删除行列，以及单元格内快速换行。
+- **Windows HTML 标记**：调淡编辑时的标签颜色，让正文更易阅读。
+
+#### 问题修复
+
+- 修复 Android 更新弹窗样式和部分公式显示问题。
+- 修复 Windows 远程保存弹窗被遮挡及表格位置输入框出现双边框的问题。
+
+### English
+
+#### Feature updates
+
+- **Interface and themes**: Updated the Android interface and added a theme preview page, along with refinements to InkMark Light and Dark.
+- **Android editing**: Added a Save button and an unsaved-changes prompt.
+- **Reading resume on Windows**: Return to your last reading position when you reopen a document.
+- **Table editing on Windows**: Duplicate, insert, or delete multiple rows or columns, and add cell line breaks with a shortcut.
+- **HTML markers on Windows**: HTML tags are less prominent while editing, making the text easier to read.
+
+#### Bug fixes
+
+- Fixed update dialog styling and some equation rendering issues on Android.
+- Fixed overlapping remote save dialogs and an extra border on the table position field on Windows.
+
 ## 1.1.2 — 2026-11-24 (Windows / Android)
 
 ### 中文

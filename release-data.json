@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T01:52:33.989Z",
+  "generatedAt": "2026-12-03T16:59:03.045Z",
   "brand": {
     "name": "InkMark",
     "repo": "1ATLAS0/InkMark-Release",
@@ -9,17 +9,17 @@
     "allReleasesApiUrl": "https://api.github.com/repos/1ATLAS0/InkMark-Release/releases"
   },
   "latest": {
-    "version": "1.1.2",
-    "tag": "v1.1.2",
-    "releaseDate": "2026-11-24",
-    "releaseUrl": "https://github.com/1ATLAS0/InkMark-Release/releases/tag/v1.1.2",
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "releaseDate": "2026-12-04",
+    "releaseUrl": "https://github.com/1ATLAS0/InkMark-Release/releases/tag/v1.2.0",
     "assets": [
       {
-        "name": "inkmark-win-x64-1.1.2-setup.exe",
-        "size": 129624400,
-        "sizeFormatted": "123.62 MB",
-        "sha256": "2adb3ec0809608fb04a95d45fe33e2a60195fec2f3d12e73f8b9b758b43ef81f",
-        "downloadUrl": "https://github.com/1ATLAS0/InkMark-Release/releases/download/v1.1.2/inkmark-win-x64-1.1.2-setup.exe",
+        "name": "inkmark-win-x64-1.2.0-setup.exe",
+        "size": 129641008,
+        "sizeFormatted": "123.64 MB",
+        "sha256": "2c2848d535de39b254fb8aa36d1c927ac45b8ea510947047038d87e95c8afa4d",
+        "downloadUrl": "https://github.com/1ATLAS0/InkMark-Release/releases/download/v1.2.0/inkmark-win-x64-1.2.0-setup.exe",
         "id": "win-setup",
         "order": 10,
         "platform": "windows",
@@ -31,11 +31,11 @@
         "descEn": "Includes file associations and auto-update"
       },
       {
-        "name": "inkmark-win-x64-1.1.2.zip",
-        "size": 178168372,
-        "sizeFormatted": "169.91 MB",
-        "sha256": "8fbf2ddde8e850ba62a9482f03bf49ece3b126281b4449dc640273ddc7169114",
-        "downloadUrl": "https://github.com/1ATLAS0/InkMark-Release/releases/download/v1.1.2/inkmark-win-x64-1.1.2.zip",
+        "name": "inkmark-win-x64-1.2.0.zip",
+        "size": 178183854,
+        "sizeFormatted": "169.93 MB",
+        "sha256": "f2a8e94957f7306a738443d60b684597a856868fb99599f5f34f5478bdf5efb0",
+        "downloadUrl": "https://github.com/1ATLAS0/InkMark-Release/releases/download/v1.2.0/inkmark-win-x64-1.2.0.zip",
         "id": "win-zip",
         "order": 20,
         "platform": "windows",
@@ -47,11 +47,11 @@
         "descEn": "Extract and run anywhere"
       },
       {
-        "name": "InkMark-v1.1.2-android.apk",
-        "size": 8991747,
-        "sizeFormatted": "8.58 MB",
-        "sha256": "3babed7a799ba14d58cdfe27b0a70a2e6a70d786b9e82e13141c0b9103411ffa",
-        "downloadUrl": "https://github.com/1ATLAS0/InkMark-Release/releases/download/v1.1.2/InkMark-v1.1.2-android.apk",
+        "name": "InkMark-v1.2.0-android.apk",
+        "size": 9013915,
+        "sizeFormatted": "8.60 MB",
+        "sha256": "bf01c5af715a8ea18f2622db733445917fd0cacefdbfd2ee0d8e267e802f6406",
+        "downloadUrl": "https://github.com/1ATLAS0/InkMark-Release/releases/download/v1.2.0/InkMark-v1.2.0-android.apk",
         "id": "android-release",
         "order": 30,
         "platform": "android",
@@ -63,8 +63,8 @@
         "descEn": "For Android phones and tablets"
       }
     ],
-    "releaseNotesMd": "# InkMark 1.1.2\n\n## 中文\n\n### 功能更新\n\n- **HTML 标记显示**：实时预览中行内 HTML 标记默认隐藏，聚焦或悬停时显示，并新增“始终显示 HTML 标记”开关。\n- **主题引导**：桌面端首次启动时提供主题选择引导，可即时预览并切换浅色或深色风格。\n\n### 问题修复\n\n- 修复撤销和反撤销视图定位异常的问题。\n- 修复行内时间文本颜色错误、Android 系统栏配色同步等若干已知问题。\n\n## English\n\n### Feature updates\n\n- **HTML markers**: Inline HTML tags are hidden by default in live preview, appear on focus or hover, and can be kept visible with the new \"Always Show HTML Markers\" option.\n- **Theme onboarding**: Desktop shows a theme picker on first launch with live preview.\n\n### Bug fixes\n\n- Fixed undo and redo view positioning issues.\n- Fixed incorrect color on inline timestamps, Android system bar theme sync, and other known issues.\n",
-    "sha256SumsRaw": "2adb3ec0809608fb04a95d45fe33e2a60195fec2f3d12e73f8b9b758b43ef81f  inkmark-win-x64-1.1.2-setup.exe\n8fbf2ddde8e850ba62a9482f03bf49ece3b126281b4449dc640273ddc7169114  inkmark-win-x64-1.1.2.zip\n3babed7a799ba14d58cdfe27b0a70a2e6a70d786b9e82e13141c0b9103411ffa  InkMark-v1.1.2-android.apk"
+    "releaseNotesMd": "# InkMark 1.2.0\n\n## 中文\n\n### 功能更新\n\n- **界面与主题**：Android 更新界面并新增主题预览页，调整 InkMark 浅色和深色主题。\n- **Android 编辑**：新增保存按钮和未保存提示。\n- **Windows 继续阅读**：重新打开文档时，可回到上次阅读的位置。\n- **Windows 表格编辑**：支持批量复制、插入和删除行列，以及单元格内快速换行。\n- **Windows HTML 标记**：调淡编辑时的标签颜色，让正文更易阅读。\n\n### 问题修复\n\n- 修复 Android 更新弹窗样式和部分公式显示问题。\n- 修复 Windows 远程保存弹窗被遮挡及表格位置输入框出现双边框的问题。\n\n## English\n\n### Feature updates\n\n- **Interface and themes**: Updated the Android interface and added a theme preview page, along with refinements to InkMark Light and Dark.\n- **Android editing**: Added a Save button and an unsaved-changes prompt.\n- **Reading resume on Windows**: Return to your last reading position when you reopen a document.\n- **Table editing on Windows**: Duplicate, insert, or delete multiple rows or columns, and add cell line breaks with a shortcut.\n- **HTML markers on Windows**: HTML tags are less prominent while editing, making the text easier to read.\n\n### Bug fixes\n\n- Fixed update dialog styling and some equation rendering issues on Android.\n- Fixed overlapping remote save dialogs and an extra border on the table position field on Windows.\n",
+    "sha256SumsRaw": "2c2848d535de39b254fb8aa36d1c927ac45b8ea510947047038d87e95c8afa4d  inkmark-win-x64-1.2.0-setup.exe\nf2a8e94957f7306a738443d60b684597a856868fb99599f5f34f5478bdf5efb0  inkmark-win-x64-1.2.0.zip\nbf01c5af715a8ea18f2622db733445917fd0cacefdbfd2ee0d8e267e802f6406  InkMark-v1.2.0-android.apk"
   },
   "benchmarks": {
     "scaleFixtures": [
@@ -95,6 +95,16 @@
     ]
   },
   "changelog": [
+    {
+      "version": "1.2.0",
+      "tag": "v1.2.0",
+      "date": "2026-12-04",
+      "platforms": "Windows / Android",
+      "heading": "1.2.0 — 2026-12-04 (Windows / Android)",
+      "zh": "#### 功能更新\r\n\r\n- **界面与主题**：Android 更新界面并新增主题预览页，调整 InkMark 浅色和深色主题。\r\n- **Android 编辑**：新增保存按钮和未保存提示。\r\n- **Windows 继续阅读**：重新打开文档时，可回到上次阅读的位置。\r\n- **Windows 表格编辑**：支持批量复制、插入和删除行列，以及单元格内快速换行。\r\n- **Windows HTML 标记**：调淡编辑时的标签颜色，让正文更易阅读。\r\n\r\n#### 问题修复\r\n\r\n- 修复 Android 更新弹窗样式和部分公式显示问题。\r\n- 修复 Windows 远程保存弹窗被遮挡及表格位置输入框出现双边框的问题。",
+      "en": "#### Feature updates\r\n\r\n- **Interface and themes**: Updated the Android interface and added a theme preview page, along with refinements to InkMark Light and Dark.\r\n- **Android editing**: Added a Save button and an unsaved-changes prompt.\r\n- **Reading resume on Windows**: Return to your last reading position when you reopen a document.\r\n- **Table editing on Windows**: Duplicate, insert, or delete multiple rows or columns, and add cell line breaks with a shortcut.\r\n- **HTML markers on Windows**: HTML tags are less prominent while editing, making the text easier to read.\r\n\r\n#### Bug fixes\r\n\r\n- Fixed update dialog styling and some equation rendering issues on Android.\r\n- Fixed overlapping remote save dialogs and an extra border on the table position field on Windows.",
+      "raw": "### 中文\r\n\r\n#### 功能更新\r\n\r\n- **界面与主题**：Android 更新界面并新增主题预览页，调整 InkMark 浅色和深色主题。\r\n- **Android 编辑**：新增保存按钮和未保存提示。\r\n- **Windows 继续阅读**：重新打开文档时，可回到上次阅读的位置。\r\n- **Windows 表格编辑**：支持批量复制、插入和删除行列，以及单元格内快速换行。\r\n- **Windows HTML 标记**：调淡编辑时的标签颜色，让正文更易阅读。\r\n\r\n#### 问题修复\r\n\r\n- 修复 Android 更新弹窗样式和部分公式显示问题。\r\n- 修复 Windows 远程保存弹窗被遮挡及表格位置输入框出现双边框的问题。\r\n\r\n### English\r\n\r\n#### Feature updates\r\n\r\n- **Interface and themes**: Updated the Android interface and added a theme preview page, along with refinements to InkMark Light and Dark.\r\n- **Android editing**: Added a Save button and an unsaved-changes prompt.\r\n- **Reading resume on Windows**: Return to your last reading position when you reopen a document.\r\n- **Table editing on Windows**: Duplicate, insert, or delete multiple rows or columns, and add cell line breaks with a shortcut.\r\n- **HTML markers on Windows**: HTML tags are less prominent while editing, making the text easier to read.\r\n\r\n#### Bug fixes\r\n\r\n- Fixed update dialog styling and some equation rendering issues on Android.\r\n- Fixed overlapping remote save dialogs and an extra border on the table position field on Windows."
+    },
     {
       "version": "1.1.2",
       "tag": "v1.1.2",
